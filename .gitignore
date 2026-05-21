@@ -1,0 +1,16 @@
+# Python environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit specific (Ignore secrets, but keep config for theming!)
+.streamlit/secrets.toml
+
+# OS generated files
+.DS_Store
+Thumbs.db
